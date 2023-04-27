@@ -9,6 +9,7 @@
     * [Авторизация][auth]
     * [Оповещения][notification]
     * [Админская панель][admin]
+    * [Брокер сообщений][rabbitmq]
 
 
 [docs]: https://github.com/slavoyar/database-monitoring/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B
