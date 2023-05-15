@@ -1,6 +1,9 @@
-Вспомогательные данные хранятся в appsettings.jsonСекрет (Secret)
-Время жизни токета (TokenValidityInMinutes)
-Время жизни токета Обновления (RefreshTokenValidityInDays)
+Используется стандартная генерация JWT токета
+
+* Вспомогательные данные хранятся в appsettings.json
+  * Секрет (Secret)
+  * Время жизни токета (TokenValidityInMinutes)
+  * Время жизни токета Обновления (RefreshTokenValidityInDays)
 
 ***
 
