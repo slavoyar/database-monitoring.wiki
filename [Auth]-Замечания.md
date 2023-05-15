@@ -9,4 +9,4 @@ https://learn.microsoft.com/en-us/ef/core/querying/related-data/\
 
 2. При создании БД загружаются стандартные роли в БД и УЗ администратора admin@admin
 
-3. Для избежания ошибок методов Identity , UserName пользователя должен быьт равен Email пользователя
+3. Для избежания ошибок методов Identity , UserName пользователя должен быть равен Email пользователя
