@@ -3,8 +3,8 @@
 * GetRefreshToken - доступ только после авторизации
 * Вспомогательные данные хранятся в appsettings.json
   * Секрет (Secret)
-  * Время жизни токета (TokenValidityInMinutes)
-  * Время жизни токета Обновления (RefreshTokenValidityInDays)
+  * Время жизни токета (TokenValidityInMinutes) = 60 минут
+  * Время жизни токета Обновления (RefreshTokenValidityInDays) = 7 дней
 
 ***
 
