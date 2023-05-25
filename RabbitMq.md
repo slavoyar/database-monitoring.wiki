@@ -1,6 +1,6 @@
 RabbitMq ussage
 
-API
+API из записок из дискорда
 
     AGGREGATION => ServerDownEvent   => NOTIFICATION
     AGGREGATION => ServerUpEvent   => NOTIFICATION
